@@ -153,6 +153,11 @@ public class TicTacToe {
             
             System.out.println();
             System.out.println("Here is the board numbered 1 through 9 ");
+            
+            System.out.println("1. 2. 3.");
+            System.out.println("4. 5. 6.");
+            System.out.println("7. 8. 9." );
+           
             printBoard(board);
             System.out.println();
             
