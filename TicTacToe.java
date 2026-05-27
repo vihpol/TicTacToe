@@ -189,22 +189,9 @@ public class TicTacToe {
                  } else {
                      currentPlayer = ans1.charAt(0);
                  }
-                 
-                 
-            
-                //  int num1 =  scanner.nextInt();
-                //  Input(board, num1, ans2.charAt(0));
-                //  if (isInSpot(board, num1)) {
-                //       printBoard(board);
-                //  } else {
-                //       System.out.print("Player 2, Enter a number from 1 to 9: ");
-                //  }
 
             }
-            
-           
-            
-  
+
         } else {
             System.out.println("Have a good day");
         }
